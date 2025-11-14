@@ -1,0 +1,44 @@
+{
+  "users": {
+    "vitalik": {},
+    "user2": {},
+    "user3": {},
+    "user4": {}
+  },
+  "files": {
+    "vitalik_1.txt": {
+      "owner": "vitalik",
+      "users": {
+        "user2": "rwxd"
+      }
+    },
+    "vitaliK_2.txt": {
+      "owner": "vitalik",
+      "users": {}
+    },
+    "vitaik_3.txt": {
+      "owner": "vitalik",
+      "users": {}
+    },
+    "user2_2.txt": {
+      "owner": "user2",
+      "users": {}
+    },
+    "user2_3.ttt.txt": {
+      "owner": "user2",
+      "users": {}
+    },
+    "user3_1.txt": {
+      "owner": "user3",
+      "users": {}
+    },
+    "user3_2.txt": {
+      "owner": "user3",
+      "users": {}
+    },
+    "user3_3.txt": {
+      "owner": "user3",
+      "users": {}
+    }
+  }
+}
